@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: agentic-coding-repo-2025-10-15-1637
+  description: A software component for advanced coding solutions developed by Ayush-Singh3.
+  annotations:
+    github.com/project-slug: Ayush-Singh3/agentic_coding_repo-2025-10-15-1637
+    jira/project-key: SCRUM
+    jira/label: backstage-component:agentic-coding-repo-2025-10-15-1637
+spec:
+  type: application
+  owner: ICS
+  lifecycle: experimental
